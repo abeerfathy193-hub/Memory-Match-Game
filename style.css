@@ -1,0 +1,41 @@
+body{
+    background-image: url(images/brain.jpg);
+    background-position: center;
+    background-size: 20%;
+    font-family: Algerian;
+}
+h1{
+    background: linear-gradient(45deg, #ff6a00, #ee0979, #4c18db);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+img{
+    width: 50%;
+    height: 75%;
+    object-fit: contain;
+}
+#OuterProgressBar{
+    height: 1.5rem;
+}
+.btn-gradient {
+    background: linear-gradient(45deg, #ff6a00, #ee0979, #4c18db);
+    color: #ffffff; 
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 15px rgba(238, 9, 121, 0.5); 
+    background: linear-gradient(45deg, #ee0979, #4c18db, #ff6a00); 
+}
+.custom-card {
+    background: rgba(255, 255, 255, 0.8); 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+    border-radius: 12px;
+    padding: 2rem;
+}
+.modal-content{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(162, 249, 151);
+}

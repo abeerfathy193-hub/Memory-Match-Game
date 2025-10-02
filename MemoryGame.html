@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.css">
+    <script type="module" src="Scripts/main.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="d-flex justify-content-center min-vh-100 align-items-center">
+            <div class="custom-card text-center">
+                <div id="Section1">
+                    <h1 class="display-1">Memory Match Game</h1>
+                    <button class="btn btn-lg btn-gradient" id="Medium">Medium</button>
+                    <button class="btn btn-lg btn-gradient" id="Hard">Hard</button>
+                </div>
+                <div id="Section2" hidden>
+                    <div class="progress" role="progressbar" aria-label="Success striped example" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" id="OuterProgressBar">
+                        <div class="progress-bar progress-bar-striped bg-success" style="width: 0%" id="ProgressBar"></div>
+                    </div>
+                    <br>
+                    <div class="row" id="imgsId">
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <div hidden>
+        <audio src="audio/fulltrack.mp3" loop></audio>
+        <audio src=""></audio>
+    </div>
+    <div id="ModalId" class="modal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title">Congratulation</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+            <p>🎉🏆You Win!👑🥳</p>
+            <p>Time: </p>
+        </div>
+        <div class="modal-footer justify-content-center">
+            <button type="button" class="btn btn-success">Play Again</button>
+        </div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>
